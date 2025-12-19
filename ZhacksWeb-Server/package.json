@@ -1,0 +1,25 @@
+{
+  "name": "zhacksweb-proxy",
+  "version": "1.0.0",
+  "description": "Zhacks Web - Full Ultraviolet Proxy Server",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["proxy", "ultraviolet", "web-proxy"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mercuryworkshop/bare-mux": "^2.0.5",
+    "@mercuryworkshop/epoxy-transport": "^2.1.10",
+    "@titaniumnetwork-dev/ultraviolet": "^3.2.7",
+    "@mercuryworkshop/wisp-js": "^0.1.1",
+    "express": "^4.21.2",
+    "compression": "^1.7.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

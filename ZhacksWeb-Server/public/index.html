@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zhacks Web - A hacker-themed web proxy browser">
+    <title>Zhacks Web - Hacker Browser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header">
+        <div id="brand">
+            <span class="logo-icon">🎭</span>
+            <span id="logo">ZHACKS WEB</span>
+            <span id="mode-indicator">🕵️ INCOGNITO MODE</span>
+        </div>
+        
+        <div id="tabs-container"></div>
+        
+        <div id="controls">
+            <button class="nav-btn" onclick="navigateBack()" title="Back">◄</button>
+            <button class="nav-btn" onclick="navigateForward()" title="Forward">►</button>
+            <button class="nav-btn" onclick="reloadPage()" title="Reload">↻</button>
+            <button class="nav-btn" onclick="goHome()" title="Home">🏠</button>
+            
+            <div id="url-bar">
+                <span class="lock-icon">🔒</span>
+                <input type="text" id="url-input" placeholder="Enter URL or search..." />
+                <button class="go-btn" onclick="loadUrl()">GO</button>
+            </div>
+            
+            <button class="icon-btn" onclick="toggleIncognito()" title="Toggle Incognito">🕵️</button>
+            <button class="icon-btn" onclick="toggleSettings()" title="Settings">⚙️</button>
+        </div>
+    </div>
+    
+    <div id="content">
+        <div id="status-bar">
+            <div class="status-item">
+                <span class="status-indicator"></span>
+                <span id="status-text">Ready</span>
+            </div>
+            <div class="status-item">
+                <span id="proxy-status">Ultraviolet Proxy Active</span>
+            </div>
+        </div>
+        
+        <div id="loading">
+            <div class="spinner"></div>
+            <div>Loading...</div>
+        </div>
+    </div>
+    
+    <!-- Settings Panel -->
+    <div id="settings-panel">
+        <div class="settings-header">
+            <h2>⚙️ SETTINGS</h2>
+            <p>Configure Zhacks Web</p>
+        </div>
+        <div class="settings-content">
+            <div class="setting-group">
+                <h3>🌐 Proxy Settings</h3>
+                <div class="setting-item">
+                    <span class="setting-label">Proxy Engine</span>
+                    <select id="proxy-engine">
+                        <option value="ultraviolet">Ultraviolet (Recommended)</option>
+                    </select>
+                </div>
+                <div class="setting-item">
+                    <span class="setting-label">Search Engine</span>
+                    <select id="search-engine">
+                        <option value="duckduckgo">DuckDuckGo</option>
+                        <option value="google">Google</option>
+                        <option value="bing">Bing</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="setting-group">
+                <h3>🎨 Appearance</h3>
+                <div class="setting-item">
+                    <span class="setting-label">Theme</span>
+                    <select>
+                        <option>Dark Green (Default)</option>
+                        <option>Cyber Blue</option>
+                        <option>Matrix Green</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="setting-group">
+                <h3>🔒 Privacy</h3>
+                <div class="setting-item">
+                    <span class="setting-label">Clear History on Exit</span>
+                    <input type="checkbox" class="toggle-switch" />
+                </div>
+                <div class="setting-item">
+                    <span class="setting-label">Block Trackers</span>
+                    <input type="checkbox" class="toggle-switch" checked />
+                </div>
+            </div>
+            
+            <div class="setting-group">
+                <h3>ℹ️ About</h3>
+                <div class="about-text">
+                    <p><strong>Zhacks Web Browser</strong></p>
+                    <p>Version: 2.0.0 (Ultraviolet)</p>
+                    <p>Powered by TitaniumNetwork Ultraviolet</p>
+                    <p class="warning">
+                        ✅ Full proxy support - Browse any website!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load Ultraviolet scripts -->
+    <script src="/uv/uv.bundle.js"></script>
+    <script src="/uv/uv.config.js"></script>
+    <script src="/baremux/bare.cjs"></script>
+    <script src="app.js" type="module"></script>
+</body>
+</html>
